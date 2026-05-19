@@ -1,0 +1,1001 @@
+Years_of_Experience,Education_Level,Job_Role,Working_Hours_per_Week,Salary_Category
+38,High School,Manager,54,High
+28,Master,Manager,37,High
+14,PhD,Analyst,59,High
+7,High School,Manager,41,Medium
+20,Bachelor,Manager,43,High
+38,High School,Data Scientist,38,High
+18,High School,HR,56,Medium
+22,Master,HR,58,High
+10,Bachelor,Sales,40,Medium
+10,Bachelor,Sales,27,Medium
+23,Bachelor,Data Scientist,47,High
+35,Master,Sales,24,High
+39,Bachelor,Analyst,36,High
+23,Master,Developer,56,High
+2,Bachelor,Developer,55,Medium
+21,Master,Developer,38,High
+1,Master,Data Scientist,46,Medium
+23,High School,Data Scientist,53,High
+29,Bachelor,Manager,30,High
+37,Master,Developer,31,High
+1,PhD,Analyst,40,Medium
+20,Bachelor,Sales,30,Medium
+32,Bachelor,Analyst,58,High
+11,PhD,Sales,47,High
+21,Bachelor,Developer,24,Medium
+24,High School,Developer,36,High
+26,PhD,Developer,39,High
+27,Bachelor,Data Scientist,31,High
+15,Bachelor,Sales,25,Medium
+14,High School,Data Scientist,36,Medium
+2,High School,Data Scientist,38,Low
+36,Bachelor,HR,45,High
+6,Master,Analyst,51,Medium
+20,Bachelor,Analyst,25,Medium
+8,Bachelor,Manager,55,Medium
+38,Bachelor,Data Scientist,57,High
+17,Bachelor,Sales,30,Medium
+3,PhD,HR,52,Medium
+24,Bachelor,HR,43,High
+13,Bachelor,Analyst,42,Medium
+8,Master,Data Scientist,34,Medium
+25,Bachelor,Manager,46,High
+1,High School,Data Scientist,30,Low
+19,Bachelor,Developer,36,High
+27,Bachelor,Data Scientist,33,High
+6,Bachelor,Developer,46,Medium
+7,Bachelor,Developer,37,Medium
+34,Master,Manager,47,High
+13,Bachelor,Sales,23,Medium
+16,Bachelor,Analyst,26,Medium
+35,Master,Data Scientist,54,High
+39,Bachelor,Developer,28,High
+3,Master,Data Scientist,27,Medium
+1,Bachelor,Sales,36,Low
+5,Bachelor,Analyst,36,Low
+3,Master,Sales,52,Medium
+28,Bachelor,Analyst,51,High
+17,Bachelor,HR,27,Medium
+25,Bachelor,Analyst,38,High
+33,Bachelor,Manager,57,High
+9,Master,Sales,22,Medium
+35,High School,Developer,24,High
+13,Bachelor,HR,32,Medium
+30,High School,Manager,50,High
+14,Master,Data Scientist,35,High
+7,Bachelor,Sales,51,Medium
+13,Master,Developer,41,High
+22,Bachelor,Analyst,48,Medium
+39,Master,Developer,41,High
+20,PhD,Data Scientist,22,High
+15,Master,HR,29,Medium
+17,Master,HR,40,Medium
+23,Bachelor,Sales,35,Medium
+25,Bachelor,HR,31,High
+24,Bachelor,Sales,21,Medium
+28,High School,Sales,43,High
+14,Bachelor,Sales,54,Medium
+0,Bachelor,Analyst,49,Low
+24,Bachelor,Manager,49,High
+6,Bachelor,Sales,54,Medium
+8,Master,Sales,38,Medium
+23,Bachelor,Manager,27,High
+0,Master,Developer,45,Medium
+7,Master,Sales,59,Medium
+23,PhD,Analyst,26,High
+10,Master,HR,49,Medium
+16,Master,HR,26,Medium
+7,PhD,Data Scientist,22,High
+34,PhD,Data Scientist,20,High
+34,High School,HR,55,High
+32,Bachelor,HR,44,High
+4,Bachelor,Analyst,56,Low
+38,High School,Manager,20,High
+27,Master,Data Scientist,34,High
+6,Master,Manager,56,High
+8,Master,Analyst,32,Medium
+7,High School,HR,59,Medium
+11,Master,Sales,27,Medium
+33,Master,Manager,24,High
+32,Master,HR,28,High
+22,PhD,HR,20,High
+23,Master,Developer,55,High
+36,Bachelor,Manager,54,High
+34,Master,Sales,21,High
+39,Bachelor,Manager,59,High
+21,High School,HR,42,Medium
+26,Master,Sales,28,High
+34,Bachelor,Analyst,53,High
+0,Master,Developer,33,Medium
+34,Bachelor,HR,23,High
+36,Master,Data Scientist,49,High
+13,Bachelor,Data Scientist,50,Medium
+2,PhD,Developer,57,High
+0,Master,Analyst,30,Medium
+4,High School,HR,54,Low
+25,Bachelor,Manager,27,High
+13,PhD,Developer,22,High
+38,Bachelor,Analyst,33,High
+26,High School,Manager,32,High
+8,Bachelor,Data Scientist,51,Medium
+14,Bachelor,Data Scientist,53,High
+14,Master,Manager,38,High
+25,Master,Developer,57,High
+12,Bachelor,Data Scientist,35,Medium
+31,Bachelor,HR,21,High
+38,Master,Sales,59,High
+31,Bachelor,Manager,36,High
+3,High School,Manager,53,Medium
+29,PhD,Data Scientist,35,High
+36,Master,Developer,57,High
+22,Master,HR,21,High
+38,Master,Developer,21,High
+14,Bachelor,Analyst,45,Medium
+28,Master,Analyst,32,High
+35,Bachelor,Sales,50,High
+12,High School,Data Scientist,53,Medium
+31,Bachelor,Data Scientist,58,High
+6,Bachelor,Data Scientist,22,Medium
+21,Master,Sales,27,High
+27,High School,Analyst,42,Medium
+1,High School,Developer,33,Low
+5,Bachelor,Sales,46,Medium
+27,Bachelor,Sales,48,High
+27,Master,Developer,58,High
+19,Bachelor,Data Scientist,58,High
+29,Master,HR,20,High
+10,Bachelor,Developer,36,Medium
+27,Bachelor,Analyst,49,High
+24,Master,Manager,32,High
+38,Bachelor,Manager,40,High
+32,Master,Sales,38,High
+0,Bachelor,Manager,38,Medium
+26,Bachelor,HR,44,High
+12,PhD,Data Scientist,41,High
+2,High School,Analyst,50,Low
+38,High School,HR,36,High
+5,Master,Analyst,42,Medium
+7,High School,Analyst,51,Low
+26,Master,Data Scientist,29,High
+8,Bachelor,Sales,29,Low
+36,PhD,Manager,55,High
+32,Master,Data Scientist,27,High
+23,Master,HR,39,High
+14,PhD,Sales,51,High
+31,Bachelor,HR,33,High
+31,PhD,Sales,47,High
+23,High School,HR,43,Medium
+11,Bachelor,Data Scientist,34,Medium
+38,Bachelor,Sales,41,High
+1,Bachelor,Sales,49,Low
+2,High School,Analyst,23,Low
+36,Master,Analyst,32,High
+16,Master,Developer,42,High
+1,PhD,HR,27,Medium
+1,High School,Analyst,37,Low
+27,Master,Developer,31,High
+22,Bachelor,Analyst,50,Medium
+36,Bachelor,HR,33,High
+31,Bachelor,Sales,53,High
+32,Bachelor,Manager,37,High
+0,Master,HR,53,Medium
+18,Bachelor,Data Scientist,30,Medium
+1,Bachelor,Analyst,31,Low
+25,High School,Analyst,34,Medium
+31,High School,Sales,50,High
+5,High School,Data Scientist,48,Medium
+31,PhD,Sales,45,High
+3,High School,Data Scientist,37,Medium
+10,High School,Manager,51,Medium
+16,Bachelor,Analyst,41,Medium
+37,Master,Analyst,57,High
+23,PhD,Manager,36,High
+4,Master,Developer,42,Medium
+33,Master,Sales,43,High
+5,Bachelor,Manager,27,Medium
+21,High School,Sales,25,Medium
+10,PhD,HR,24,Medium
+15,Master,Analyst,48,Medium
+32,Master,Sales,47,High
+8,Master,Data Scientist,30,Medium
+5,Master,Sales,20,Medium
+15,Master,HR,38,Medium
+28,PhD,Analyst,28,High
+2,PhD,Manager,46,High
+19,Master,HR,53,High
+35,Master,Analyst,23,High
+18,High School,Sales,55,Medium
+25,Master,Developer,37,High
+2,High School,Developer,34,Low
+18,Bachelor,Data Scientist,32,High
+19,PhD,Analyst,38,High
+31,Bachelor,Developer,25,High
+6,Bachelor,Manager,31,Medium
+32,Bachelor,Analyst,56,High
+39,High School,Manager,36,High
+38,Master,Manager,42,High
+17,High School,Developer,45,Medium
+39,High School,Analyst,48,High
+0,Bachelor,Sales,52,Low
+10,Master,HR,46,Medium
+27,Master,Developer,44,High
+24,High School,Developer,29,Medium
+22,Bachelor,Sales,42,Medium
+30,Bachelor,Analyst,40,High
+29,Master,Analyst,40,High
+34,Master,Manager,32,High
+6,Bachelor,Sales,56,Medium
+15,Bachelor,Sales,52,Medium
+25,Bachelor,Analyst,43,High
+1,Master,Manager,30,Medium
+0,Bachelor,Developer,36,Medium
+11,Bachelor,Data Scientist,23,Medium
+4,Bachelor,HR,44,Medium
+36,Bachelor,Developer,49,High
+31,Master,Analyst,28,High
+8,Bachelor,HR,40,Medium
+34,Master,Data Scientist,39,High
+18,Master,Data Scientist,38,High
+15,Bachelor,Manager,38,High
+2,Bachelor,HR,31,Low
+19,Master,Manager,56,High
+23,Bachelor,Developer,36,High
+32,Bachelor,Sales,56,High
+23,PhD,Sales,58,High
+10,High School,Sales,47,Medium
+7,High School,HR,54,Medium
+35,Bachelor,Sales,37,High
+37,PhD,Developer,33,High
+39,High School,Manager,54,High
+19,High School,HR,26,Medium
+34,High School,Manager,32,High
+24,High School,HR,37,Medium
+34,High School,Manager,56,High
+24,Bachelor,Data Scientist,32,High
+28,Bachelor,Manager,55,High
+17,Bachelor,Sales,50,Medium
+17,Bachelor,Data Scientist,21,High
+1,High School,Manager,35,Low
+34,Bachelor,HR,28,High
+15,Bachelor,HR,28,Medium
+35,Master,HR,57,High
+32,High School,Analyst,30,High
+3,Bachelor,Developer,41,Medium
+32,Bachelor,HR,52,High
+13,Master,Data Scientist,55,High
+20,Master,HR,42,Medium
+19,Bachelor,Analyst,53,High
+7,Bachelor,Sales,28,Low
+6,PhD,Data Scientist,43,High
+2,High School,Analyst,27,Low
+16,High School,Sales,26,Medium
+32,Bachelor,Data Scientist,55,High
+11,High School,Manager,37,Medium
+21,PhD,Developer,22,High
+21,Master,Developer,47,High
+29,Bachelor,Analyst,25,High
+37,Bachelor,Sales,40,High
+37,PhD,Developer,47,High
+7,Master,Sales,59,Medium
+26,Master,Sales,20,High
+26,PhD,Analyst,55,High
+33,PhD,Analyst,40,High
+20,Master,Analyst,54,High
+29,High School,Developer,32,High
+32,Bachelor,Analyst,29,High
+27,Master,Developer,29,High
+32,Bachelor,Analyst,32,High
+4,Master,HR,56,Medium
+18,High School,Sales,57,Medium
+3,High School,Analyst,43,Low
+34,Bachelor,Data Scientist,21,High
+16,High School,Sales,41,Medium
+27,PhD,Sales,36,High
+29,Master,Analyst,55,High
+28,Master,Manager,33,High
+5,Master,Analyst,29,Medium
+34,Bachelor,Sales,54,High
+36,Bachelor,Data Scientist,44,High
+23,Bachelor,Sales,22,Medium
+28,Bachelor,Data Scientist,57,High
+30,Bachelor,Developer,36,High
+34,Bachelor,HR,31,High
+32,Bachelor,Sales,43,High
+20,PhD,Analyst,48,High
+31,Master,Developer,44,High
+22,Bachelor,HR,55,Medium
+32,Master,Analyst,45,High
+2,Master,Manager,57,Medium
+17,High School,Analyst,20,Low
+24,Master,Data Scientist,39,High
+30,Master,Data Scientist,47,High
+2,Bachelor,Manager,35,Medium
+39,Bachelor,Developer,36,High
+23,Bachelor,HR,59,High
+31,Bachelor,Analyst,47,High
+21,High School,Data Scientist,31,Medium
+22,Master,Developer,46,High
+1,High School,Manager,49,Medium
+26,Bachelor,Sales,53,High
+1,PhD,Data Scientist,56,High
+25,Master,Manager,25,High
+16,Bachelor,Analyst,26,Medium
+39,Bachelor,HR,51,High
+32,High School,Data Scientist,51,High
+8,Master,Data Scientist,44,High
+38,High School,Analyst,52,High
+28,Bachelor,Sales,26,Medium
+25,PhD,Developer,31,High
+34,High School,HR,35,Medium
+24,Master,Data Scientist,35,High
+23,PhD,HR,55,High
+12,High School,Data Scientist,32,Medium
+6,Master,HR,26,Medium
+35,Bachelor,Manager,55,High
+19,PhD,Data Scientist,28,High
+0,Bachelor,HR,51,Low
+7,Master,Developer,30,Medium
+15,Bachelor,Manager,27,Medium
+13,Master,Manager,52,High
+11,Master,Developer,42,High
+22,Bachelor,HR,44,Medium
+14,Master,Analyst,27,Medium
+27,Bachelor,Developer,41,High
+33,High School,HR,23,High
+1,High School,Developer,59,Medium
+31,Bachelor,Developer,22,High
+22,Bachelor,Data Scientist,48,High
+21,PhD,HR,48,High
+24,High School,Analyst,53,Medium
+21,Master,Data Scientist,53,High
+21,High School,Developer,47,Medium
+5,Master,Sales,32,Medium
+14,PhD,Developer,34,High
+36,Bachelor,Developer,42,High
+32,Master,HR,45,High
+7,High School,HR,23,Low
+4,Master,Data Scientist,45,Medium
+38,Bachelor,Analyst,59,High
+3,PhD,Data Scientist,28,High
+5,High School,Manager,24,Medium
+31,Bachelor,Developer,51,High
+29,Master,Sales,39,High
+34,Bachelor,Developer,30,High
+39,High School,Developer,34,High
+15,High School,Data Scientist,51,High
+12,Bachelor,Sales,47,Medium
+29,Bachelor,Sales,41,High
+18,High School,Sales,36,Medium
+16,Bachelor,Data Scientist,45,High
+18,High School,Developer,26,Medium
+27,Master,Data Scientist,45,High
+25,High School,HR,44,Medium
+36,Bachelor,HR,29,High
+25,High School,Data Scientist,38,High
+22,Bachelor,Sales,30,Medium
+8,Master,Developer,32,Medium
+11,Bachelor,Data Scientist,27,Medium
+0,High School,Data Scientist,59,Medium
+0,Master,Data Scientist,23,Medium
+33,Master,Manager,50,High
+31,High School,HR,47,High
+24,Master,Sales,30,High
+39,PhD,Analyst,20,High
+0,High School,Sales,57,Low
+15,Master,Analyst,43,Medium
+38,Master,Manager,50,High
+4,Bachelor,Data Scientist,45,Medium
+21,High School,Manager,24,Medium
+28,High School,Manager,39,High
+2,Master,Developer,30,Medium
+11,PhD,HR,52,High
+25,Master,Analyst,57,High
+15,Bachelor,Data Scientist,46,Medium
+36,Master,Analyst,53,High
+21,Bachelor,Sales,34,Medium
+28,Bachelor,Analyst,51,High
+13,High School,Sales,40,Low
+27,Master,HR,24,High
+4,Bachelor,Sales,25,Low
+29,Master,Analyst,57,High
+4,Bachelor,Analyst,41,Medium
+11,High School,Sales,37,Low
+15,High School,Manager,33,Medium
+25,Bachelor,HR,29,Medium
+25,PhD,Developer,32,High
+20,High School,Data Scientist,50,High
+38,Master,Analyst,49,High
+35,Bachelor,Data Scientist,22,High
+32,Master,Developer,49,High
+29,Bachelor,Data Scientist,25,High
+36,Master,Developer,48,High
+22,Master,Sales,27,High
+9,Bachelor,Manager,52,Medium
+4,High School,Analyst,36,Low
+35,Master,Developer,30,High
+33,PhD,Data Scientist,32,High
+30,High School,Analyst,30,Medium
+9,Master,Manager,50,High
+18,PhD,Sales,47,High
+31,Master,Analyst,25,High
+0,PhD,Developer,35,Medium
+4,Master,Manager,23,Medium
+3,Bachelor,Data Scientist,54,Medium
+15,Bachelor,Manager,45,High
+23,Bachelor,Manager,31,High
+15,Master,HR,30,Medium
+1,Master,Manager,56,Medium
+27,Bachelor,Manager,44,High
+31,Master,Analyst,37,High
+26,Master,Data Scientist,38,High
+19,Bachelor,Analyst,42,Medium
+23,Bachelor,Analyst,57,Medium
+11,Bachelor,Developer,37,Medium
+34,High School,Analyst,45,High
+32,Bachelor,HR,25,High
+32,High School,HR,23,High
+36,High School,Developer,48,High
+11,Bachelor,Sales,53,Medium
+2,Bachelor,Data Scientist,36,Medium
+0,High School,Data Scientist,35,Medium
+32,Master,Analyst,21,High
+39,Bachelor,Analyst,53,High
+9,PhD,Sales,27,Medium
+28,PhD,Analyst,32,High
+12,High School,Data Scientist,27,Medium
+11,Bachelor,Manager,49,Medium
+30,High School,HR,51,High
+1,Bachelor,Manager,55,Medium
+34,Master,Manager,49,High
+22,Bachelor,Data Scientist,20,High
+16,Bachelor,Manager,58,High
+25,Bachelor,Sales,36,High
+7,High School,Developer,39,Medium
+28,Master,Analyst,43,High
+25,Bachelor,Developer,41,High
+9,Bachelor,HR,48,Medium
+25,Bachelor,Analyst,41,High
+33,PhD,Manager,28,High
+6,High School,HR,56,Medium
+3,Bachelor,Analyst,29,Low
+10,Master,Sales,55,Medium
+28,Bachelor,Sales,56,High
+35,PhD,Sales,47,High
+24,Master,Sales,47,High
+20,Master,Manager,40,High
+35,Master,Developer,43,High
+9,PhD,Analyst,59,High
+36,PhD,Manager,21,High
+8,Master,Sales,27,Medium
+23,Master,Developer,46,High
+34,High School,HR,41,High
+34,High School,HR,56,High
+35,Bachelor,HR,46,High
+17,High School,Sales,48,Medium
+38,Bachelor,HR,22,High
+31,Bachelor,Data Scientist,32,High
+23,Bachelor,Analyst,29,Medium
+22,Master,Analyst,55,High
+31,PhD,Sales,28,High
+36,High School,Data Scientist,46,High
+11,Bachelor,Manager,53,Medium
+12,Master,Manager,20,High
+22,High School,HR,51,Medium
+24,Master,Developer,44,High
+34,Bachelor,Manager,48,High
+29,Bachelor,Developer,26,High
+16,PhD,Analyst,22,High
+19,Bachelor,Developer,39,Medium
+24,Master,Analyst,39,High
+21,Master,Data Scientist,49,High
+12,High School,Data Scientist,54,Medium
+18,Master,Sales,54,High
+35,PhD,Sales,58,High
+11,High School,HR,46,Medium
+18,Master,Manager,45,High
+11,Bachelor,HR,33,Medium
+8,Master,Analyst,36,Medium
+6,Master,HR,37,Medium
+27,Bachelor,Developer,48,High
+13,PhD,Analyst,39,High
+30,PhD,Sales,46,High
+18,Master,Data Scientist,37,High
+15,Master,Sales,23,Medium
+4,Master,Manager,20,Medium
+34,Bachelor,Analyst,20,High
+11,Master,Analyst,45,Medium
+24,Bachelor,Developer,39,High
+20,Bachelor,Manager,42,High
+35,Master,Data Scientist,29,High
+22,Bachelor,Analyst,30,Medium
+15,High School,Analyst,24,Medium
+38,High School,Developer,20,High
+38,Bachelor,HR,36,High
+13,Master,Data Scientist,41,High
+30,Bachelor,Sales,53,High
+4,Master,Manager,48,High
+34,Bachelor,Analyst,23,High
+22,Master,Analyst,24,High
+28,Bachelor,Sales,30,Medium
+10,Bachelor,Data Scientist,40,Medium
+17,Master,HR,54,High
+11,Master,Analyst,31,Medium
+8,Bachelor,Data Scientist,45,Medium
+9,High School,Sales,38,Low
+16,High School,Developer,26,Medium
+37,High School,HR,26,High
+6,Master,Manager,45,High
+12,Bachelor,Analyst,59,Medium
+39,Bachelor,Data Scientist,24,High
+8,Bachelor,Developer,40,Medium
+26,High School,Manager,33,High
+1,Bachelor,Data Scientist,23,Medium
+4,Bachelor,Data Scientist,42,Medium
+28,Bachelor,Manager,39,High
+36,Bachelor,Developer,34,High
+37,Master,Sales,48,High
+18,High School,Developer,27,Medium
+7,PhD,HR,38,Medium
+0,Bachelor,Analyst,58,Medium
+21,Master,Manager,47,High
+16,Master,Sales,46,Medium
+6,Master,Manager,23,Medium
+24,Master,Manager,34,High
+3,Bachelor,Developer,54,Medium
+35,Bachelor,Analyst,56,High
+5,Bachelor,HR,20,Low
+30,Bachelor,Data Scientist,22,High
+18,High School,Data Scientist,43,Medium
+38,Bachelor,Manager,46,High
+26,Master,Analyst,59,High
+9,Bachelor,Sales,55,Medium
+25,Master,Developer,53,High
+18,Master,Analyst,48,High
+38,PhD,Analyst,43,High
+2,Bachelor,Developer,43,Medium
+12,Bachelor,Manager,23,Medium
+27,Bachelor,Analyst,22,Medium
+19,Bachelor,Data Scientist,53,High
+27,Master,Developer,42,High
+7,Bachelor,Sales,42,Medium
+38,Master,HR,24,High
+0,Bachelor,Manager,50,Medium
+2,Master,Developer,25,Medium
+12,Master,HR,56,Medium
+27,Bachelor,HR,29,High
+24,Bachelor,Sales,59,Medium
+32,Bachelor,Analyst,26,High
+37,High School,Sales,58,High
+5,Bachelor,Analyst,57,Medium
+31,High School,Analyst,40,High
+20,Bachelor,Developer,39,High
+15,Bachelor,Developer,22,Medium
+20,Bachelor,Manager,41,High
+10,Master,Analyst,23,Medium
+36,High School,HR,47,High
+35,Master,Data Scientist,31,High
+34,Bachelor,Manager,57,High
+18,Bachelor,Developer,55,High
+19,Master,Sales,24,Medium
+17,High School,Manager,32,Medium
+13,Bachelor,Manager,42,Medium
+14,Bachelor,Manager,49,High
+30,Bachelor,Manager,56,High
+0,Bachelor,Data Scientist,44,Medium
+2,Bachelor,Sales,46,Low
+15,Master,Sales,33,Medium
+22,Bachelor,Sales,55,Medium
+10,Bachelor,Analyst,58,Medium
+11,Bachelor,HR,35,Medium
+9,Master,Sales,41,Medium
+31,High School,Manager,40,High
+15,Bachelor,Manager,40,High
+7,Bachelor,Sales,27,Low
+37,PhD,Sales,35,High
+11,Bachelor,Manager,50,Medium
+23,Bachelor,Analyst,29,Medium
+27,Bachelor,Developer,51,High
+7,Master,Developer,53,High
+27,Bachelor,Sales,28,Medium
+35,Bachelor,Data Scientist,36,High
+25,Master,Sales,30,High
+7,Master,Sales,51,Medium
+27,Bachelor,Developer,29,High
+27,Master,Manager,41,High
+36,Bachelor,Sales,36,High
+35,Bachelor,Manager,23,High
+26,High School,Manager,44,High
+16,PhD,Data Scientist,40,High
+8,High School,Manager,56,Medium
+32,Bachelor,Developer,57,High
+19,High School,Analyst,20,Medium
+12,Master,Analyst,44,Medium
+27,Bachelor,HR,55,High
+28,High School,Sales,36,High
+12,High School,Developer,43,Medium
+34,High School,Manager,21,High
+5,Bachelor,Analyst,59,Medium
+17,Master,Developer,34,High
+4,Bachelor,Analyst,51,Low
+24,Bachelor,Manager,58,High
+1,Master,Analyst,25,Medium
+9,High School,Sales,20,Low
+29,Bachelor,Sales,42,High
+4,PhD,HR,58,High
+32,Bachelor,HR,36,High
+0,Bachelor,Analyst,53,Low
+17,Bachelor,Developer,48,High
+31,Bachelor,Sales,28,High
+10,Bachelor,Developer,32,Medium
+20,High School,Developer,25,Medium
+25,High School,Analyst,25,Medium
+24,High School,Developer,39,High
+21,PhD,Sales,22,High
+26,Master,Manager,36,High
+12,High School,HR,31,Medium
+32,High School,Manager,20,High
+33,Master,Developer,36,High
+34,High School,Manager,22,High
+0,Bachelor,Sales,45,Low
+20,PhD,Sales,34,High
+5,Bachelor,Developer,55,Medium
+27,Master,Analyst,51,High
+16,PhD,Manager,51,High
+4,Bachelor,Analyst,23,Low
+30,High School,Analyst,37,Medium
+4,Bachelor,Data Scientist,38,Medium
+37,Master,Developer,54,High
+2,Master,HR,59,Medium
+22,Master,Sales,33,High
+36,High School,Sales,52,High
+36,Master,Developer,33,High
+9,PhD,HR,53,High
+9,Master,Sales,23,Medium
+18,PhD,Developer,43,High
+16,Master,Sales,48,Medium
+20,Master,Analyst,38,Medium
+13,Bachelor,Manager,25,Medium
+8,Bachelor,Manager,52,High
+0,High School,Sales,59,Low
+12,Master,Data Scientist,38,High
+3,Bachelor,HR,20,Low
+0,Master,HR,24,Low
+39,PhD,HR,46,High
+31,Master,Analyst,35,High
+33,High School,HR,25,Medium
+27,Bachelor,Manager,59,High
+30,High School,Analyst,32,Medium
+7,Master,Developer,54,High
+38,Master,HR,38,High
+25,PhD,HR,31,High
+33,Bachelor,Developer,35,High
+2,PhD,HR,29,Medium
+11,Master,Developer,44,High
+0,Bachelor,Analyst,39,Low
+4,Master,Manager,50,High
+29,Bachelor,Developer,23,High
+29,Bachelor,Data Scientist,42,High
+16,Master,Developer,21,High
+22,Bachelor,HR,41,Medium
+14,Master,Analyst,56,High
+36,Master,Sales,27,High
+20,Bachelor,Analyst,26,Medium
+13,Bachelor,Sales,33,Medium
+1,Bachelor,Developer,22,Medium
+10,Bachelor,Manager,35,Medium
+38,Bachelor,Data Scientist,38,High
+37,Bachelor,Analyst,37,High
+33,High School,HR,35,High
+37,Bachelor,Sales,27,High
+33,High School,HR,52,High
+17,Master,Manager,31,High
+29,Master,Sales,30,High
+14,Bachelor,Analyst,24,Medium
+26,Bachelor,Developer,46,High
+33,PhD,HR,31,High
+37,Master,Manager,36,High
+32,PhD,Analyst,25,High
+23,Master,Analyst,52,High
+14,High School,Analyst,24,Low
+29,High School,Analyst,47,High
+16,Bachelor,Sales,33,Medium
+4,Bachelor,Analyst,24,Low
+28,Bachelor,HR,52,High
+3,Bachelor,Manager,38,Medium
+9,Bachelor,Sales,41,Medium
+16,Master,Analyst,24,Medium
+9,Master,Data Scientist,21,Medium
+16,Bachelor,Data Scientist,49,High
+19,Master,Manager,58,High
+23,Bachelor,Developer,23,High
+4,Master,Developer,52,Medium
+33,High School,Sales,32,High
+5,PhD,Sales,39,Medium
+1,Master,Sales,26,Low
+12,Bachelor,Developer,34,Medium
+10,High School,Data Scientist,42,Medium
+22,Bachelor,Developer,33,High
+15,High School,HR,42,Medium
+30,High School,Analyst,38,Medium
+10,Master,Sales,48,Medium
+15,Bachelor,Data Scientist,39,High
+7,Master,Manager,48,Medium
+3,PhD,Manager,43,High
+39,Bachelor,Analyst,37,High
+3,Bachelor,Data Scientist,29,Medium
+24,High School,Developer,27,Medium
+2,Master,Developer,45,Medium
+31,Bachelor,HR,48,High
+2,PhD,HR,29,Medium
+26,Master,Developer,36,High
+28,Bachelor,Manager,21,High
+31,High School,Sales,25,Medium
+18,Master,Manager,24,High
+20,Master,HR,47,High
+4,High School,Analyst,24,Low
+17,Bachelor,Developer,37,Medium
+27,Master,HR,45,High
+21,High School,HR,39,Medium
+20,PhD,Sales,46,High
+5,Bachelor,Developer,31,Medium
+0,High School,Sales,26,Low
+4,Master,Developer,22,Medium
+11,Bachelor,Sales,29,Medium
+25,Bachelor,Manager,53,High
+33,High School,Analyst,44,High
+13,High School,Analyst,54,Medium
+25,Master,Developer,35,High
+26,Bachelor,Data Scientist,21,High
+8,Bachelor,HR,43,Medium
+25,Master,HR,29,High
+21,Master,Developer,57,High
+29,High School,Sales,41,Medium
+16,Bachelor,Data Scientist,45,Medium
+25,PhD,Manager,58,High
+35,Master,Sales,46,High
+0,Bachelor,Sales,48,Low
+7,Bachelor,Developer,57,Medium
+34,Bachelor,Developer,39,High
+14,Master,HR,46,High
+21,Master,Developer,39,High
+13,Master,Developer,38,Medium
+25,Master,Developer,39,High
+27,Master,HR,54,High
+22,High School,Manager,21,High
+13,Bachelor,Manager,49,High
+23,High School,Developer,53,High
+1,Bachelor,HR,41,Low
+25,Master,Manager,22,High
+13,Bachelor,Sales,25,Medium
+6,Bachelor,Manager,34,Medium
+2,High School,Manager,46,Medium
+22,Bachelor,HR,29,Medium
+17,Bachelor,Sales,28,Medium
+37,Bachelor,HR,52,High
+34,Master,Developer,51,High
+14,Bachelor,Analyst,25,Medium
+24,Master,Manager,55,High
+36,High School,Analyst,21,High
+27,High School,HR,48,Medium
+9,Bachelor,HR,23,Low
+38,Bachelor,HR,20,High
+16,Master,Analyst,38,Medium
+38,Bachelor,HR,45,High
+21,Bachelor,Developer,44,High
+25,Master,HR,29,High
+24,High School,Data Scientist,34,Medium
+16,Bachelor,Analyst,41,Medium
+12,Master,Data Scientist,40,High
+19,Master,HR,41,Medium
+24,Bachelor,Developer,55,High
+3,PhD,Manager,53,High
+9,Master,Sales,49,Medium
+2,Bachelor,Sales,44,Low
+17,Master,HR,47,High
+35,Bachelor,Developer,20,High
+21,Bachelor,Analyst,23,Medium
+33,Bachelor,Data Scientist,26,High
+7,Bachelor,Data Scientist,28,Medium
+39,Master,Data Scientist,55,High
+18,Bachelor,Analyst,38,Medium
+36,Master,Sales,20,High
+5,Master,Developer,29,Medium
+25,High School,Analyst,55,High
+33,Master,Data Scientist,28,High
+5,Bachelor,HR,51,Medium
+36,Bachelor,Manager,51,High
+32,Master,Analyst,25,High
+21,Bachelor,Analyst,57,High
+20,Bachelor,Developer,36,High
+5,High School,Developer,29,Low
+5,High School,Analyst,46,Low
+3,Bachelor,Data Scientist,54,Medium
+29,Bachelor,Manager,40,High
+10,PhD,Developer,44,High
+29,Bachelor,Data Scientist,47,High
+30,Bachelor,HR,34,High
+23,Bachelor,Developer,23,High
+8,High School,Data Scientist,48,Medium
+2,PhD,Data Scientist,28,High
+30,Master,Manager,46,High
+39,Master,Manager,45,High
+36,High School,HR,38,High
+35,Bachelor,Data Scientist,47,High
+23,Bachelor,Sales,36,Medium
+30,Master,Data Scientist,39,High
+5,High School,Manager,59,Medium
+1,Bachelor,Sales,58,Medium
+19,PhD,Developer,42,High
+27,Bachelor,Developer,51,High
+10,Bachelor,Analyst,52,Medium
+3,High School,Manager,24,Medium
+14,PhD,Analyst,53,High
+5,High School,Sales,59,Low
+29,Master,Manager,30,High
+37,Master,HR,22,High
+1,Bachelor,Data Scientist,52,Medium
+14,Master,HR,30,Medium
+10,High School,Sales,35,Low
+7,Bachelor,Manager,37,Medium
+25,Master,Sales,49,High
+4,Master,Data Scientist,29,Medium
+5,Master,Developer,37,Medium
+25,Bachelor,Developer,57,High
+3,High School,Sales,38,Low
+18,High School,Analyst,55,Medium
+19,High School,Manager,32,Medium
+32,Bachelor,Manager,22,High
+19,Bachelor,Developer,29,Medium
+11,Bachelor,HR,57,Medium
+0,Bachelor,Data Scientist,20,Medium
+25,Bachelor,HR,46,High
+13,Bachelor,HR,27,Medium
+37,Master,Sales,36,High
+36,Bachelor,Developer,28,High
+10,PhD,Developer,25,High
+35,Master,Developer,44,High
+12,High School,Sales,58,Medium
+2,Master,Analyst,47,Medium
+32,Bachelor,HR,52,High
+5,Bachelor,Sales,56,Medium
+9,Bachelor,Manager,28,Medium
+4,Bachelor,Data Scientist,37,Medium
+22,Bachelor,Analyst,40,Medium
+9,Bachelor,Manager,21,Medium
+1,Master,HR,57,Medium
+12,Master,Developer,59,High
+39,Bachelor,HR,55,High
+1,Master,Sales,56,Medium
+19,High School,Data Scientist,34,Medium
+0,Bachelor,Sales,47,Low
+36,Master,Analyst,37,High
+8,Bachelor,Analyst,53,Medium
+16,High School,Data Scientist,41,Medium
+8,High School,Manager,30,Medium
+10,Bachelor,Manager,32,Medium
+14,PhD,Analyst,23,Medium
+23,Bachelor,Analyst,41,Medium
+37,PhD,Developer,26,High
+34,Bachelor,Manager,43,High
+29,Bachelor,Data Scientist,23,High
+30,Bachelor,Manager,47,High
+4,Master,Developer,34,Medium
+13,High School,Sales,20,Low
+10,Master,Analyst,22,Medium
+8,Master,Analyst,33,Medium
+33,Bachelor,Developer,57,High
+11,PhD,Data Scientist,20,High
+34,Master,Analyst,57,High
+34,Master,HR,57,High
+0,High School,Analyst,40,Low
+39,Bachelor,HR,48,High
+21,Bachelor,Developer,24,Medium
+28,Bachelor,Developer,29,High
+7,High School,Analyst,47,Low
+10,Master,Manager,40,High
+36,High School,HR,26,High
+13,Bachelor,Data Scientist,22,Medium
+29,PhD,Analyst,39,High
+34,Master,Data Scientist,38,High
+20,Bachelor,Analyst,54,Medium
+36,Master,Manager,23,High
+4,High School,Manager,24,Low
+18,High School,Manager,20,Medium
+13,Master,Sales,23,Medium
+25,Bachelor,Manager,31,High
+3,Bachelor,Developer,46,Medium
+24,Bachelor,Developer,42,High
+24,High School,Sales,44,Medium
+17,Bachelor,HR,40,Medium
+39,Bachelor,Data Scientist,43,High
+7,Master,Analyst,44,Medium
+38,Master,Analyst,51,High
+39,Bachelor,Sales,51,High
+13,Bachelor,Developer,24,Medium
+31,High School,Analyst,55,High
+37,High School,Developer,58,High
+32,Master,HR,35,High
+22,Bachelor,Data Scientist,52,High
+14,High School,HR,40,Medium
+32,Master,Sales,28,High
+24,Master,Manager,25,High
+16,Master,Manager,54,High
+32,Bachelor,Manager,58,High
+1,Bachelor,HR,41,Low
+13,Bachelor,Analyst,24,Medium
+39,High School,Data Scientist,42,High
+39,Master,Manager,36,High
+38,Master,Sales,31,High
+5,Master,Sales,42,Medium
+5,Master,Manager,35,Medium
+2,Bachelor,Manager,22,Medium
+6,Master,Data Scientist,49,High
+7,Bachelor,Manager,41,Medium
+14,Bachelor,Data Scientist,28,Medium
+28,Bachelor,Sales,48,High
+32,High School,Manager,56,High
+29,Bachelor,HR,42,High
+38,PhD,HR,32,High
+26,Bachelor,Sales,51,High
+35,High School,Data Scientist,42,High
+28,Bachelor,HR,36,High
+37,Master,Data Scientist,59,High
+32,Bachelor,HR,40,High
+36,Master,HR,21,High
+26,High School,Data Scientist,56,High
+32,Master,Analyst,25,High
+3,Bachelor,HR,37,Low
+21,Master,Manager,49,High
+1,Master,Sales,41,Medium
+9,High School,Analyst,52,Low
+4,High School,Data Scientist,49,Medium
+9,High School,Analyst,36,Medium
+32,Bachelor,Developer,51,High
+37,Bachelor,Developer,33,High
+12,Master,HR,29,Medium
+30,Bachelor,HR,55,High
+35,Bachelor,Manager,53,High
+23,High School,Sales,28,Medium
+14,High School,Analyst,47,Medium
+28,Master,Developer,30,High
+7,Bachelor,HR,33,Medium
+4,Master,Sales,58,Medium
+28,Master,Analyst,38,High
+3,Master,HR,34,Medium
+11,Master,HR,47,Medium
+1,Bachelor,Developer,43,Medium
+26,PhD,Developer,27,High
+30,High School,HR,28,Medium
+35,High School,Data Scientist,52,High
+35,Master,HR,52,High
+25,PhD,Sales,38,High
+26,Master,HR,22,High
+4,High School,Manager,29,Low
+19,Bachelor,Manager,59,High
+10,PhD,Manager,20,High
+9,Bachelor,Data Scientist,48,Medium
+39,Master,Data Scientist,53,High
+37,Master,HR,32,High
+5,Bachelor,Manager,20,Medium
+7,Bachelor,Data Scientist,53,Medium
+22,Bachelor,Developer,48,High
+25,Bachelor,HR,32,Medium
+11,Master,Sales,48,Medium
+25,Bachelor,Analyst,58,High
+12,Master,HR,43,Medium
+39,High School,Analyst,45,High
+17,PhD,Manager,36,High
+24,Bachelor,Analyst,26,Medium
+32,High School,Manager,32,High
+39,High School,Developer,24,High
+11,Master,Analyst,45,Medium
+35,Master,HR,22,High
+3,Master,Manager,26,Medium
+4,High School,HR,58,Medium
+36,High School,Data Scientist,20,High
+7,Bachelor,Manager,36,Medium
+27,Bachelor,Analyst,44,High
+30,Bachelor,Manager,22,High
+8,PhD,HR,34,Medium
+28,PhD,Developer,48,High
